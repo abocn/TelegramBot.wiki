@@ -68,7 +68,7 @@ It is important to keep the `config.env` secure and not share its sensitive info
 
 #### Example `config.env`
 
-A simple example of a `config.env` file might be:
+A simple example (and the bot's defaults) of a `config.env` file might be:
 ```
 TGBOT_TOKEN="0000000000:AAAaaAAaaaaAaAaaAAAaaaAaaaaAAAAAaaa"
 TGBOT_ADMINS=[0000000000, 1111111111, 2222222222]
